@@ -30,7 +30,7 @@
             </div>
 
             <!-- Dots Indicator -->
-            <div class="slider-dots">
+            <div class="slider-dots" *ngIf="heroSlides.length > 1">
                 <button *ngFor="let slide of heroSlides; let i = index" [class.active]="currentSlide === i"
                     (click)="goToSlide(i)" [attr.aria-label]="'Go to slide ' + (i + 1)">
                 </button>

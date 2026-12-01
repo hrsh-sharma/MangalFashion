@@ -65,41 +65,34 @@ export class DenverComponent implements OnInit, OnDestroy, AfterViewInit {
 
   public collectionSlides = [
     {
-      image: 'assets/images/summer-collection-women.png',
-      alt: 'Summer Women Collection',
+      image: 'assets/images/Winter Plaid Alpine Fashion.png',
+      alt: 'Winter Women Collection',
       tag: 'NEW ARRIVAL',
-      titleLine1: 'SUMMER',
+      titleLine1: 'WINTER',
       titleLine2: 'WOMEN',
       subtitle: 'BY MANGAL FASHION',
       tagline: 'ELEGANCE FOR EVERY OCCASION',
-      link: '/collections/summer-collection'
+      link: '/collections/winter-collection'
     },
     {
-      image: 'assets/images/summer-collection-men .png',
-      alt: 'Summer Men Collection',
+      image: 'assets/images/men-winter.jpg',
+      alt: 'Winter Men Collection',
       tag: 'NEW ARRIVAL',
-      titleLine1: 'SUMMER',
+      titleLine1: 'WINTER',
       titleLine2: 'MEN',
       subtitle: 'BY MANGAL FASHION',
       tagline: 'STYLE THAT SPEAKS FOR ITSELF',
-      link: '/collections/summer-collection'
+      link: '/collections/winter-collection'
     }
   ];
 
   public heroSlides = [
     {
-      image: 'assets/images/summer women.png',
-      alt: 'Mangal Fashion Summer Women Collection',
+      image: 'assets/images/Luxury Winter Collection at a Snowy Alpine Lodge.png',
+      alt: 'Mangal Fashion Luxury Winter Collection',
       link: '/collections',
-      saleText: 'FASHION SALE',
-      saleSubtext: 'Running Now!'
-    },
-    {
-      image: 'assets/images/summer-hero.png',
-      alt: 'Mangal Fashion Summer Collection',
-      link: '/collections',
-      saleText: 'SUMMER SALE',
-      saleSubtext: 'UPTO 70% OFF'
+      saleText: 'WINTER COLLECTION',
+      saleSubtext: 'Luxury Alpine Edit'
     }
   ];
 
